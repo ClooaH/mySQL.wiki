@@ -9,3 +9,7 @@ sudo service mysql restart
 mysql -u 'username' -p
 
 id -> int unsigned auto increment primary
+
+show, alter, describe, select, etc.
+
+show table test; show database sqlintro; select * from test; describe test;

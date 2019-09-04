@@ -7,3 +7,5 @@ grant all privileges  on *.* to 'username'@'localhost' indentified by 'password'
 sudo service mysql restart
 
 mysql -u 'username' -p
+
+id -> int unsigned auto increment primary

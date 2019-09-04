@@ -1,0 +1,9 @@
+# Commando
+
+## Skapa en ny user
+
+grant all privileges  on *.* to 'username'@'localhost' indentified by 'password';
+
+sudo service mysql restart
+
+mysql -u 'username' -p

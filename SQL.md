@@ -13,3 +13,5 @@ id -> int unsigned auto increment primary
 show, alter, describe, select, etc.
 
 show table test; show database sqlintro; select * from test; describe test;
+
+insert into tablename values ();

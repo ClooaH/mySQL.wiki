@@ -15,3 +15,5 @@ show, alter, describe, select, etc.
 show table test; show database sqlintro; select * from test; describe test;
 
 insert into table(name) values ();
+
+select * from tablename1 join tablename2 on tablename1.user.id = users.id;

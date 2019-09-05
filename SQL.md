@@ -8,10 +8,10 @@ sudo service mysql restart
 
 mysql -u 'username' -p
 
-id -> int unsigned auto increment primary
+id() -> int unsigned auto increment primary key (id)
 
 show, alter, describe, select, etc.
 
 show table test; show database sqlintro; select * from test; describe test;
 
-insert into tablename values ();
+insert into table(name) values ();
